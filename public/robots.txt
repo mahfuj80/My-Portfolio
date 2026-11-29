@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahfuj80.github.io/My-Portfolio/sitemap.xml
+Sitemap: https://mahfujurrahman.web.app/sitemap.xml

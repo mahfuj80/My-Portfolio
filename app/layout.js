@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://mahfuj80.github.io/My-Portfolio"),
+  metadataBase: new URL("https://mahfujurrahman.web.app"),
   title: {
     default:
       "Mahfujur Rahman | Full-Stack Software Engineer, Systems Architect & Backend Developer",
@@ -42,11 +42,11 @@ export const metadata = {
     "DevOps",
     "Dhaka Bangladesh",
   ],
-  authors: [{ name: "Mahfujur Rahman", url: "https://mahfuj80.github.io/My-Portfolio/" }],
+  authors: [{ name: "Mahfujur Rahman", url: "https://mahfujurrahman.web.app/" }],
   creator: "Mahfujur Rahman",
   publisher: "Mahfujur Rahman",
   alternates: {
-    canonical: "https://mahfuj80.github.io/My-Portfolio/",
+    canonical: "https://mahfujurrahman.web.app/",
   },
   robots: {
     index: true,
@@ -64,7 +64,7 @@ export const metadata = {
   openGraph: {
     type: "profile",
     locale: "en_US",
-    url: "https://mahfuj80.github.io/My-Portfolio/",
+    url: "https://mahfujurrahman.web.app/",
     title:
       "Mahfujur Rahman | Full-Stack Software Engineer, Systems Architect & Backend Developer",
     description:
@@ -102,14 +102,14 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://mahfuj80.github.io/My-Portfolio/#person",
+      "@id": "https://mahfujurrahman.web.app/#person",
       "name": "Mahfujur Rahman",
       "alternateName": ["Md. Mahfujur Rahman", "Mahfuj"],
-      "url": "https://mahfuj80.github.io/My-Portfolio/",
+      "url": "https://mahfujurrahman.web.app/",
       "image": {
         "@type": "ImageObject",
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#image",
-        "url": "https://mahfuj80.github.io/My-Portfolio/mahfujur-rahman.png",
+        "@id": "https://mahfujurrahman.web.app/#image",
+        "url": "https://mahfujurrahman.web.app/mahfujur-rahman.png",
         "caption":
           "Mahfujur Rahman - Full-Stack Software Engineer, Systems Architect and Backend Developer",
       },
@@ -160,30 +160,30 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://mahfuj80.github.io/My-Portfolio/#website",
-      "url": "https://mahfuj80.github.io/My-Portfolio/",
+      "@id": "https://mahfujurrahman.web.app/#website",
+      "url": "https://mahfujurrahman.web.app/",
       "name": "Mahfujur Rahman Portfolio",
       "publisher": {
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#person",
+        "@id": "https://mahfujurrahman.web.app/#person",
       },
     },
     {
       "@type": "ProfilePage",
-      "@id": "https://mahfuj80.github.io/My-Portfolio/#webpage",
-      "url": "https://mahfuj80.github.io/My-Portfolio/",
+      "@id": "https://mahfujurrahman.web.app/#webpage",
+      "url": "https://mahfujurrahman.web.app/",
       "name":
         "Mahfujur Rahman | Full-Stack Software Engineer, Systems Architect & Backend Developer",
       "isPartOf": {
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#website",
+        "@id": "https://mahfujurrahman.web.app/#website",
       },
       "about": {
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#person",
+        "@id": "https://mahfujurrahman.web.app/#person",
       },
       "mainEntity": {
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#person",
+        "@id": "https://mahfujurrahman.web.app/#person",
       },
       "primaryImageOfPage": {
-        "@id": "https://mahfuj80.github.io/My-Portfolio/#image",
+        "@id": "https://mahfujurrahman.web.app/#image",
       },
     },
   ],

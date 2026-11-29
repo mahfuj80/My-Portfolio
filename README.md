@@ -2,7 +2,7 @@
 
 My personal portfolio website, built with the **Next.js App Router** as a fully static, SEO-optimized site and deployed on Firebase Hosting.
 
-**Live site: [mahfujur-rahman-b856b.web.app](https://mahfujur-rahman-b856b.web.app/)**
+**Live site: [mahfujurrahman.web.app](https://mahfujurrahman.web.app/)**
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
