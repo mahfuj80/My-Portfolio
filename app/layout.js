@@ -131,7 +131,7 @@ const jsonLd = {
       },
       "sameAs": [
         "https://github.com/mahfuj80",
-        "https://www.linkedin.com/in/mahfujur-rahman-632590202/",
+        "https://www.linkedin.com/in/mahfuj80/",
         "https://twitter.com/Mahfuj_A_A_",
         "https://dev.to/mahfujurrahman",
         "https://medium.com/@mahfujurrahman06627",

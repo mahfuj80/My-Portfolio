@@ -39,7 +39,7 @@ const infoItems = [
 
 const socials = [
   { name: "GitHub", href: "https://github.com/mahfuj80", icon: FaGithub },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/mahfujur-rahman-632590202/", icon: FaLinkedinIn },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/mahfuj80/", icon: FaLinkedinIn },
   { name: "Twitter", href: "https://twitter.com/Mahfuj_A_A_", icon: FaTwitter },
   { name: "Dev.to", href: "https://dev.to/mahfujurrahman", icon: FaDev },
   { name: "Medium", href: "https://medium.com/@mahfujurrahman06627", icon: FaMedium },
