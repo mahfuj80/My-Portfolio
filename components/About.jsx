@@ -14,8 +14,8 @@ export default function About() {
     {
       icon: <FaRocket className="text-xl text-cyan-500" />,
       title: "Radical Technical Adaptability",
-      subtitle: "Web · Desktop · Mobile · CMS",
-      desc: "No platform bottleneck is insurmountable — Tauri for low-resource desktop apps, React Native / Flutter for native mobile, and custom WordPress plugins & Gutenberg blocks built from first principles.",
+      subtitle: "Web · Desktop · Mobile · Cloud",
+      desc: "No platform bottleneck is insurmountable — NestJS and Next.js for SaaS platforms, Tauri for low-resource desktop apps, and React Native / Flutter for native mobile.",
     },
     {
       icon: <FaShieldAlt className="text-xl text-blue-500" />,
