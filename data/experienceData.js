@@ -1,10 +1,10 @@
 const experience = [
   {
     id: 1,
-    role: "Full Stack Developer",
-    company: "Linkware Solutions BD Ltd.",
-    period: "Oct 2025 – Present",
-    location: "Dhaka, Bangladesh",
+    role: "Senior Full Stack Developer & Software Architect",
+    company: "LINKWARE",
+    period: "Apr 2026 – Present",
+    location: "Dhaka, Bangladesh (on-site)",
     current: true,
     summary:
       "Leading enterprise backend architecture, service modularization, and zero-downtime cloud delivery.",
@@ -19,10 +19,10 @@ const experience = [
   },
   {
     id: 2,
-    role: "Next.js Developer",
-    company: "NEXSTACK",
-    period: "Sep 2024 – Sep 2025",
-    location: "Dhaka, Bangladesh",
+    role: "Junior Software Engineer",
+    company: "Nexstack",
+    period: "Sep 2024 – Oct 2025",
+    location: "Singapore (remote)",
     current: false,
     summary:
       "Architected enterprise-grade, SEO-optimized web applications on the Next.js App Router.",
@@ -31,24 +31,25 @@ const experience = [
       "Engineered optimal client-side caching, incremental static regeneration (ISR), and SSR hydration for sub-second page performance and top-tier SEO.",
       "Integrated secure REST and GraphQL endpoints, handling complex authentication, token refresh flows, and state management.",
       "Standardized developer workflows and automated deployment pipelines using GitHub Actions CI/CD.",
+      "Built AI and automation features with LangChain and n8n, integrated with Strapi headless CMS backends.",
     ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "GraphQL", "REST APIs", "GitHub Actions"],
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GraphQL", "REST APIs", "Strapi", "LangChain", "n8n", "GitHub Actions"],
   },
   {
     id: 3,
     role: "Junior Web Developer",
-    company: "Lyricz Software",
+    company: "Lyricz Softwares",
     period: "Aug 2023 – Aug 2024",
-    location: "Dhaka, Bangladesh",
+    location: "Kushtia, Bangladesh (on-site)",
     current: false,
     summary:
-      "Built full-stack features, core relational schemas, and responsive design systems.",
+      "Built full-stack features and REST APIs with Django, backed by PostgreSQL, including e-commerce features.",
     highlights: [
-      "Engineered full-stack features using React.js, Node.js, and Tailwind CSS across multiple customer-facing products.",
+      "Built REST APIs with Django and Django REST Framework, backed by PostgreSQL, including e-commerce features.",
       "Designed normalized relational database schemas, modeled entity relationships, and built secure CRUD APIs.",
-      "Ensured pixel-perfect responsiveness, cross-browser compatibility, and seamless UI/UX execution across all screen viewports.",
+      "Built responsive frontends with Vue.js, Nuxt.js, Next.js and Tailwind CSS.",
     ],
-    stack: ["React.js", "Node.js", "Tailwind CSS", "SQL", "REST APIs"],
+    stack: ["Django", "Django REST Framework", "PostgreSQL", "Vue.js", "Nuxt.js", "Next.js", "Tailwind CSS"],
   },
 ];
 

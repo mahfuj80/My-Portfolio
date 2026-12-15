@@ -1,14 +1,11 @@
 import fitnessTrackerBlack from '@/src/assets/Projects/fitnessTrackerBlack.png';
 import skillSwaprWhite from '@/src/assets/Projects/skillSwaprWhite.png';
-import techInnovateHubWhite from '@/src/assets/Projects/techInnovateHubWhite.png';
-import eventManagement from '@/src/assets/Projects/eventManagement.png';
 
 import react from '@/src/assets/icons/react.png';
 import mongo from '@/src/assets/icons/mongo.png';
 import tailwind from '@/src/assets/icons/tailwind.png';
 import firebase from '@/src/assets/icons/firebase.png';
 import express from '@/src/assets/icons/express.png';
-import javaScript from '@/src/assets/icons/JavaScript.png';
 
 const projects = [
   {
@@ -59,53 +56,6 @@ const projects = [
       { name: "Firebase", icon: firebase },
       { name: "MongoDB", icon: mongo },
       { name: "Express.js", icon: express },
-    ],
-  },
-  {
-    id: 3,
-    name: "Tech Innovate Hub",
-    tagline: "Brand-Centric E-Commerce & Tech Hardware Catalog",
-    featured: false,
-    category: "frontend",
-    liveLink: "https://tech-innovate-hub.web.app/",
-    GithubLink: "https://github.com/mahfuj80/tech-innovate-hub-a10-client",
-    serverLink: "https://github.com/mahfuj80/tech-innovate-hub-a10-server",
-    images: [techInnovateHubWhite],
-    description:
-      "Modern electronics and tech gadget store with multi-brand inventory management, real-time cart synchronization, and complete CRUD product lifecycle handling.",
-    highlights: [
-      "Custom brand filtering with instant catalog updates",
-      "Cart state management with persistent storage",
-      "Interactive product evaluation with dynamic ratings",
-    ],
-    technologies: [
-      { name: "React", icon: react },
-      { name: "Tailwind CSS", icon: tailwind },
-      { name: "Firebase", icon: firebase },
-      { name: "MongoDB", icon: mongo },
-    ],
-  },
-  {
-    id: 4,
-    name: "Event Management",
-    tagline: "Interactive Booking & Event Production Portal",
-    featured: false,
-    category: "frontend",
-    liveLink: "https://event-management-a9-7fba6.web.app/",
-    GithubLink: "https://event-management-a9-7fba6.web.app/",
-    images: [eventManagement],
-    description:
-      "Showcase of exquisite corporate and private event services with interactive quotation calculators, instant booking inquiries, and customer testimonials.",
-    highlights: [
-      "Dynamic service packages with cost estimates",
-      "Firebase authentication with protected user bookings",
-      "Mobile-optimized fluid layouts and photo galleries",
-    ],
-    technologies: [
-      { name: "React", icon: react },
-      { name: "Tailwind CSS", icon: tailwind },
-      { name: "Firebase", icon: firebase },
-      { name: "JavaScript", icon: javaScript },
     ],
   },
 ];

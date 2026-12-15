@@ -1,4 +1,4 @@
-import { FaNetworkWired, FaMoneyBillWave, FaPuzzlePiece } from "react-icons/fa";
+import { FaNetworkWired, FaMoneyBillWave, FaShieldAlt } from "react-icons/fa";
 
 // Production work from the resume's "Key Architectural & Product Highlights".
 // These are proprietary/client systems, so they carry no public links.
@@ -21,11 +21,11 @@ const highlights = [
   },
   {
     id: 3,
-    title: "Custom WordPress & Gutenberg Plugin Ecosystem",
-    icon: FaPuzzlePiece,
+    title: "Secure SaaS Backend Foundations",
+    icon: FaShieldAlt,
     description:
-      "Engineered modern Gutenberg blocks with block.json and decoupled frontend/backend renderers.",
-    tags: ["WordPress", "Gutenberg", "PHP", "React"],
+      "Production NestJS architecture with JWT authentication, role-based access control, signed Stripe webhook verification, and hardened Docker deployment.",
+    tags: ["NestJS", "Prisma", "PostgreSQL", "Docker"],
   },
 ];
 

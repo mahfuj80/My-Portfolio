@@ -33,8 +33,6 @@ import {
   SiOllama,
   SiGnubash,
   SiModelcontextprotocol,
-  SiWordpress,
-  SiPhp,
   SiStrapi,
 } from "react-icons/si";
 import { FaAws } from "react-icons/fa6";
@@ -45,7 +43,6 @@ import {
   FaDatabase,
   FaCreditCard,
   FaRobot,
-  FaWordpress,
 } from "react-icons/fa";
 
 // Grouped by domain to mirror the "Technical Competencies" section of the resume.
@@ -67,6 +64,7 @@ const skillDomains = [
       { name: "Prisma ORM", icon: SiPrisma },
       { name: "WebSockets", icon: SiSocketdotio },
       { name: "Microservices" },
+      { name: "Strapi Headless CMS", icon: SiStrapi },
     ],
   },
   {
@@ -146,18 +144,6 @@ const skillDomains = [
       { name: "n8n" },
       { name: "Ollama", icon: SiOllama },
       { name: "Shell Scripting", icon: SiGnubash },
-    ],
-  },
-  {
-    id: "cms",
-    title: "CMS & Plugin Engineering",
-    icon: FaWordpress,
-    accent: "text-sky-500 bg-sky-500/10 border-sky-500/20",
-    skills: [
-      { name: "WordPress (Custom Plugins & Themes)", icon: SiWordpress },
-      { name: "Gutenberg Blocks (block.json)" },
-      { name: "PHP", icon: SiPhp },
-      { name: "Strapi Headless CMS", icon: SiStrapi },
     ],
   },
 ];
